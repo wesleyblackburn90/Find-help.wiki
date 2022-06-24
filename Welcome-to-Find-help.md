@@ -1,1 +1,0 @@
-Welcome to Find-help, the number one resource for getting whatever kind of help you need.
